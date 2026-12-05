@@ -2,7 +2,7 @@
   "version": "1.4.1",
   "date": "2026-12-05",
   "notes": [
-    "New wheel look: ink outlines, lime open slice and the flat lime logo, matching the panel",
+    "New Forest theme: deep green with lime, across the wheel, the panel and this site",
     "New panel look with Nunito headings, thin outlines and lime accents",
     "Download video: set From and To to download only that part of a video",
     "Fixed downloads failing with \"undefined\" when a video title has special characters",
@@ -11,7 +11,7 @@
   ],
   "win": {
     "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.1/Halos.1.4.1.Update.exe",
-    "size": 25059932
+    "size": 25059721
   },
   "mac": {
     "url": "",
@@ -19,7 +19,7 @@
   },
   "winFull": {
     "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.1/Halos.1.4.1.Setup.exe",
-    "size": 416206162
+    "size": 416158345
   },
   "macFull": {
     "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.0/Halos.1.4.0.pkg",
@@ -31,7 +31,7 @@
       "version": "1.4.1",
       "date": "2026-12-05",
       "notes": [
-        "New wheel look: ink outlines, lime open slice and the flat lime logo, matching the panel",
+        "New Forest theme: deep green with lime, across the wheel, the panel and this site",
         "New panel look with Nunito headings, thin outlines and lime accents",
         "Download video: set From and To to download only that part of a video",
         "Fixed downloads failing with \"undefined\" when a video title has special characters",
