@@ -14,17 +14,17 @@
     "size": 25008508
   },
   "mac": {
-    "url": "",
-    "size": 0
+    "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.1/Halos.1.4.1.Update.pkg",
+    "size": 100021726
   },
   "winFull": {
     "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.1/Halos.1.4.1.Setup.exe",
     "size": 416055191
   },
   "macFull": {
-    "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.0/Halos.1.4.0.pkg",
-    "size": 494222823,
-    "version": "1.4.0"
+    "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.1/Halos.1.4.1.pkg",
+    "size": 486651268,
+    "version": "1.4.1"
   },
   "history": [
     {
