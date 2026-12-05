@@ -7,93 +7,99 @@
 <meta name="description" content="Updates for Halos, the tool wheel for After Effects by Aru Animator.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:ital,wght@0,800;1,900&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #121113; --panel: #1b1a1c; --edge: rgba(255,255,255,0.08); --text: #f2efec; --muted: #a39e99; --faint: #6f6a66;
-  --accent: #e8541a; --accent-2: #ff7a3d;
+  --bg: #14122e; --chip: #1d1b42; --line: #2c2a58; --ink: #ecebff; --mute: #9a95cc; --soft: #6f69d8;
+  --lime: #C2F54C; --on-lime: #141D25;
+  --disp: "Nunito", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--bg); color: var(--text); font-family: "Instrument Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
-.wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
 header { padding: 28px 0; display: flex; align-items: center; gap: 12px; }
-header img { width: 34px; height: 34px; }
-header b { font-size: 18px; font-weight: 600; }
-header span { color: var(--faint); font-size: 14px; }
-.hero { padding: 64px 0 40px; display: grid; gap: 18px; }
-.hero h1 { margin: 0; font-size: clamp(34px, 6vw, 56px); line-height: 1.04; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance; }
-.hero h1 em { font-style: normal; color: var(--accent); }
-.hero p { margin: 0; color: var(--muted); font-size: 17px; line-height: 1.55; max-width: 600px; }
-.card { background: var(--panel); border: 1px solid var(--edge); border-radius: 16px; padding: 22px; }
-.latest { display: grid; gap: 16px; margin: 8px 0 48px; }
+header img { width: 40px; height: 40px; }
+header b { font-family: var(--disp); font-style: italic; font-weight: 900; font-size: 22px; }
+header span { color: var(--mute); font-size: 14px; }
+.hero { padding: 56px 0 40px; display: grid; gap: 18px; }
+.hero h1 { margin: 0; font-family: var(--disp); font-style: italic; font-weight: 900; font-size: clamp(36px, 6.4vw, 60px); line-height: 1.02; letter-spacing: -0.01em; text-wrap: balance; }
+.hero h1 em { font-style: italic; color: var(--lime); }
+.hero p { margin: 0; color: var(--mute); font-size: 17px; line-height: 1.6; max-width: 620px; }
+.card { background: var(--chip); border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
+.latest { display: grid; gap: 18px; margin: 8px 0 48px; border: 1.5px solid var(--ink); box-shadow: 3px 3px 0 var(--soft); }
 .latest .top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.latest h2 { margin: 0; font-size: 22px; font-weight: 600; }
-.latest .date { color: var(--faint); font-size: 14px; font-variant-numeric: tabular-nums; }
-ul.notes { margin: 0; padding-left: 18px; color: var(--muted); line-height: 1.7; }
-.dl { display: flex; gap: 10px; flex-wrap: wrap; }
-.btn { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 18px; border-radius: 10px; border: 1px solid var(--edge); background: #242226; color: var(--text); text-decoration: none; font-weight: 500; font-size: 15px; transition: background-color 140ms ease, transform 140ms ease; }
-.btn:hover { background: #2d2a2f; }
-.btn:active { transform: scale(0.98); }
-.btn.primary { background: var(--accent); border-color: transparent; color: #fff; }
-.btn.primary:hover { background: var(--accent-2); }
-.btn[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
-.btn small { color: inherit; opacity: 0.7; font-weight: 400; }
-.how { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 48px; }
-.how .card h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
-.how .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.55; }
-.how .n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: rgba(232,84,26,0.14); color: var(--accent-2); font-size: 13px; font-weight: 600; margin-bottom: 12px; }
-h2.sec { font-size: 15px; font-weight: 600; color: var(--muted); margin: 0 0 12px; letter-spacing: 0.02em; }
-.hist { display: grid; gap: 10px; margin-bottom: 64px; }
-.hist .card { padding: 16px 18px; }
-.hist .row { display: flex; justify-content: space-between; gap: 12px; }
-.hist b { font-weight: 600; }
-footer { border-top: 1px solid var(--edge); padding: 24px 0 40px; color: var(--faint); font-size: 13px; }
-.empty { color: var(--faint); }
+.latest h2 { margin: 0; font-family: var(--disp); font-style: italic; font-weight: 900; font-size: 28px; }
+.date { color: var(--mute); font-size: 14px; font-variant-numeric: tabular-nums; }
+ul.notes { margin: 0; padding-left: 18px; color: var(--mute); line-height: 1.75; }
+ul.notes li::marker { color: var(--lime); }
+.dl { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 14px; border: 1.5px solid var(--ink); background: var(--bg); color: var(--ink); text-decoration: none; font-family: var(--disp); font-style: italic; font-weight: 900; font-size: 15px; box-shadow: 2px 2px 0 var(--soft); transition: transform .12s ease, box-shadow .12s ease; }
+.btn:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--soft); }
+.btn:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--soft); }
+.btn.primary { background: var(--lime); color: var(--on-lime); }
+.btn[aria-disabled="true"] { opacity: 0.4; pointer-events: none; }
+.btn small { font-family: "Inter", sans-serif; font-style: normal; font-weight: 500; font-size: 13px; opacity: 0.75; }
+.how { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 48px; }
+.how h3 { margin: 0 0 8px; font-family: var(--disp); font-weight: 800; font-size: 17px; }
+.how p { margin: 0; color: var(--mute); font-size: 14px; line-height: 1.6; }
+.n { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 9px; background: var(--lime); color: var(--on-lime); border: 1.5px solid var(--ink); font-family: var(--disp); font-style: italic; font-weight: 900; font-size: 14px; margin-bottom: 12px; }
+h2.sec { font-family: var(--disp); font-style: italic; font-weight: 900; font-size: 20px; margin: 0 0 14px; }
+.hist { display: grid; gap: 12px; margin-bottom: 64px; }
+.hist .card { padding: 18px 20px; }
+.hist .row { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.hist b { font-family: var(--disp); font-weight: 800; }
+footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--mute); font-size: 13px; line-height: 1.6; }
+.empty { color: var(--mute); }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header><img src="logo.svg" alt=""><b>Halos</b><span>by Aru Animator</span></header>
-
   <section class="hero">
     <h1>Halos updates itself, <em>inside After Effects.</em></h1>
     <p>When a new version is out, Halos shows "Download update" in its panel. Click it, close After Effects, and the update installs. Your settings, saved expressions, library and licence stay as they are.</p>
   </section>
-
   <section class="card latest" id="latest" aria-live="polite">
     <div class="top"><h2 id="ver">Latest version</h2><span class="date" id="date"></span></div>
     <ul class="notes" id="notes"><li class="empty">Loading…</li></ul>
     <div class="dl">
       <a class="btn primary" id="win" aria-disabled="true" href="#">Windows update <small id="winSize"></small></a>
-      <a class="btn" id="mac" aria-disabled="true" href="#">Mac update <small id="macSize"></small></a>
+      <a class="btn" id="winFull" aria-disabled="true" href="#">Windows full installer <small id="winFullSize"></small></a>
+      <a class="btn" id="mac" aria-disabled="true" href="#"><span id="macLabel">Mac</span> <small id="macSize"></small></a>
     </div>
   </section>
-
   <section class="how" aria-label="How updating works">
     <div class="card"><div class="n">1</div><h3>Halos checks once a day</h3><p>Or open Window &gt; Extensions &gt; Halos &gt; Settings and click Check now.</p></div>
     <div class="card"><div class="n">2</div><h3>Click Download update</h3><p>The download happens inside After Effects. There's nothing to find or unzip.</p></div>
     <div class="card"><div class="n">3</div><h3>Close After Effects</h3><p>On Windows the update installs as soon as After Effects closes. On Mac the installer opens; click through it.</p></div>
   </section>
-
   <h2 class="sec">Earlier versions</h2>
   <section class="hist" id="hist"><div class="card empty">No earlier versions yet.</div></section>
-
-  <footer>Updates need Halos already installed and activated. To buy Halos, visit the Aru Animator page on SupportKori.</footer>
+  <footer>Updates need Halos already installed and activated. The full installer is for a fresh install or a reinstall. To buy Halos, visit the Aru Animator page on SupportKori.</footer>
 </div>
 <script>
 (function () {
   function mb(b) { return b ? Math.round(b / 1048576) + " MB" : ""; }
   function el(t, txt) { var e = document.createElement(t); if (txt) e.textContent = txt; return e; }
+  function link(id, p) {
+    var a = document.getElementById(id);
+    if (p && p.url) { a.href = p.url; a.removeAttribute("aria-disabled"); document.getElementById(id + "Size").textContent = mb(p.size); }
+  }
   fetch("latest.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (m) {
     document.getElementById("ver").textContent = "Halos " + m.version;
     document.getElementById("date").textContent = m.date || "";
     var ul = document.getElementById("notes"); ul.innerHTML = "";
     (m.notes || []).forEach(function (n) { ul.appendChild(el("li", n)); });
-    [["win", m.win], ["mac", m.mac]].forEach(function (p) {
-      var a = document.getElementById(p[0]);
-      if (p[1] && p[1].url) { a.href = p[1].url; a.removeAttribute("aria-disabled"); document.getElementById(p[0] + "Size").textContent = mb(p[1].size); }
-    });
+    link("win", m.win);
+    link("winFull", m.winFull);
+    // Mac: the update when there is one, otherwise the current Mac installer
+    var mac = (m.mac && m.mac.url) ? m.mac : m.macFull;
+    if (mac && mac.version) document.getElementById("macLabel").textContent = "Mac " + mac.version;
+    else if (m.mac && m.mac.url) document.getElementById("macLabel").textContent = "Mac update";
+    link("mac", mac);
     var h = document.getElementById("hist"), past = (m.history || []).filter(function (x) { return x.version !== m.version; });
     if (past.length) h.innerHTML = "";
     past.forEach(function (x) {

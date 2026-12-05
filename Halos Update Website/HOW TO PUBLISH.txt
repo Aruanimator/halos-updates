@@ -18,12 +18,16 @@ ONE-TIME SETUP (free)
 
 PUBLISHING AN UPDATE (e.g. 1.4.2)
 1. On GitHub: Releases > Draft a new release > tag v1.4.2 > attach
-   "Halos 1.4.2 Update.exe" and "Halos 1.4.2 Update.pkg" > Publish.
+   "Halos 1.4.2 Update.exe", "Halos 1.4.2 Setup.exe" (full installer) and,
+   when there is one, "Halos 1.4.2 Update.pkg" > Publish.
+   GitHub turns the spaces into dots: Halos.1.4.2.Update.exe
 2. Right-click each attached file > Copy link.
 3. Run (in this folder):
      python3 publish_update.py 1.4.2 "What changed" "Another change" ^
        --win <exe link> --mac <pkg link> ^
-       --win-file "Halos 1.4.2 Update.exe" --mac-file "Halos 1.4.2 Update.pkg"
+       --win-file "Halos 1.4.2 Update.exe" --mac-file "Halos 1.4.2 Update.pkg" ^
+       --win-full <setup link> --win-full-file "Halos 1.4.2 Setup.exe"
+   Leave --mac out when there's no Mac update, so Macs aren't offered one.
    (On Mac use \ instead of ^ at the line ends.)
 4. In Cloudflare, open the halos-updates project > Create deployment, and upload
    this folder again.
@@ -34,5 +38,6 @@ Users can also click Settings > Updates > Check now.
 FILES
   index.html          the public page (latest version, notes, download links)
   latest.json         what Halos reads: version, notes, and the Windows and Mac update links
+                      (winFull and macFull are only used by the web page's download buttons)
   _headers            stops latest.json being cached, so updates show up at once
   publish_update.py   updates latest.json for a new version

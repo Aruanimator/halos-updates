@@ -19,6 +19,8 @@ ap.add_argument("--win", default="")
 ap.add_argument("--mac", default="")
 ap.add_argument("--win-file", default="", help="local update .exe, to record its size")
 ap.add_argument("--mac-file", default="", help="local update .pkg, to record its size")
+ap.add_argument("--win-full", default="", help="full Windows installer link (for new installs)")
+ap.add_argument("--win-full-file", default="", help="local full installer, to record its size")
 a = ap.parse_args()
 
 path = os.path.join(here, "latest.json")
@@ -30,6 +32,8 @@ m.update({
     "win": {"url": a.win, "size": size(a.win_file)},
     "mac": {"url": a.mac, "size": size(a.mac_file)},
 })
+if a.win_full:
+    m["winFull"] = {"url": a.win_full, "size": size(a.win_full_file)}
 hist = [h for h in m.get("history", []) if h.get("version") != a.version]
 m["history"] = [{"version": a.version, "date": today, "notes": m["notes"]}] + hist
 json.dump(m, open(path, "w"), indent=2)

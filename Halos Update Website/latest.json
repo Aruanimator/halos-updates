@@ -1,10 +1,57 @@
 {
-  "version": "1.4.0",
-  "date": "2026-11-06",
-  "notes": ["First Halos release"],
-  "win": { "url": "", "size": 0 },
-  "mac": { "url": "", "size": 0 },
+  "version": "1.4.1",
+  "date": "2026-12-05",
+  "notes": [
+    "New wheel look: ink outlines, lime open slice and the flat lime logo, matching the panel",
+    "New panel look with Nunito headings, thin outlines and lime accents",
+    "Download video: set From and To to download only that part of a video",
+    "Fixed downloads failing with \"undefined\" when a video title has special characters",
+    "SupportKori licence keys now activate in every new install",
+    "Up-to-date video downloader included"
+  ],
+  "win": {
+    "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.1/Halos.1.4.1.Update.exe",
+    "size": 25059682
+  },
+  "mac": {
+    "url": "",
+    "size": 0
+  },
+  "winFull": {
+    "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.1/Halos.1.4.1.Setup.exe",
+    "size": 416106954
+  },
+  "macFull": {
+    "url": "https://github.com/Aruanimator/halos-updates/releases/download/v1.4.0/Halos.1.4.0.pkg",
+    "size": 494222823,
+    "version": "1.4.0"
+  },
   "history": [
-    { "version": "1.4.0", "date": "2026-11-06", "notes": ["First Halos release"] }
+    {
+      "version": "1.4.1",
+      "date": "2026-12-05",
+      "notes": [
+        "New wheel look: ink outlines, lime open slice and the flat lime logo, matching the panel",
+        "New panel look with Nunito headings, thin outlines and lime accents",
+        "Download video: set From and To to download only that part of a video",
+        "Fixed downloads failing with \"undefined\" when a video title has special characters",
+        "SupportKori licence keys now activate in every new install",
+        "Up-to-date video downloader included"
+      ]
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-11-08",
+      "notes": [
+        "Launch release of Halos 1.4.0",
+        "Magic Layers separates photo subjects from the background in fully designed graphics, not only photo collages",
+        "Text in scripts the OCR can't read yet, such as Bengali, is cut out as its own layer",
+        "New LaMa fill model, and MobileSAM smooths uneven edges on picture cutouts",
+        "Fixed duplicate layers, edge artifacts, washed-out colours and duplicate raw pictures on crops",
+        "Flat illustrations no longer end up as one uneditable picture",
+        "The source image is sharpened and slightly boosted in saturation before analysis",
+        "A near-single-colour backdrop is flattened to one solid colour"
+      ]
+    }
   ]
 }
